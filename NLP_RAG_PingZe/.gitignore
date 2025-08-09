@@ -1,0 +1,3 @@
+# Exclude Word and PowerPoint files
+*.docx
+*.pptx

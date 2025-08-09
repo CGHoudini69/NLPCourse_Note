@@ -1,0 +1,2 @@
+# Latest training outputs
+Test Accuracy: 0.8574

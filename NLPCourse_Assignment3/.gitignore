@@ -1,0 +1,6 @@
+# Ignore outputs and caches
+outputs/
+runs/
+cache_dir/
+__pycache__/
+*.py[cod]
